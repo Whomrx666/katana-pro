@@ -3,11 +3,11 @@
 
 <p align="center">
   <strong>Ultimate Web Reconnaissance & Vulnerability Framework</strong><br>
-  <em>"Know your enemy, know yourself" – Mr.X</em>
+  <em>"Know your enemy, know yourself" â€“ Mr.X</em>
 </p>
 
 ## Introduction
-Katana Pro is an all-in-one cybersecurity framework built for web reconnaissance, vulnerability assessment, and OSINT gathering. With **25+ integrated modules**, it automates the entire recon workflow—from basic domain intelligence to advanced vulnerability detection. Packaged in a sleek cyberpunk terminal interface, Katana Pro X runs smoothly on **Termux (Android)**, Linux, Windows, and Kali Linux—**no root required**.
+Katana Pro is an all-in-one cybersecurity framework built for web reconnaissance, vulnerability assessment, and OSINT gathering. With **25+ integrated modules**, it automates the entire recon workflowâ€”from basic domain intelligence to advanced vulnerability detection. Packaged in a sleek cyberpunk terminal interface, Katana Pro X runs smoothly on **Termux (Android)**, Linux, Windows, and Kali Linuxâ€”**no root required**.
 
 ## Instalations
 ```bash
@@ -25,12 +25,12 @@ $ python3 katana-pro.py
 
 
 ## Features
-- **25+ Modules** – From basic recon to advanced vulnerability detection.
-- **Termux Optimized** – Works flawlessly on Android.
-- **Cyberpunk UI** – Neon colors and smooth animations.
-- **Export Reports** – JSON, TXT, HTML formats.
-- **OSINT Tools** – Email harvesting, social media discovery, cloud buckets.
-- **Vulnerability Scans** – XSS, SQLi, CORS, Clickjacking, Subdomain Takeover.
+- **25+ Modules** â€“ From basic recon to advanced vulnerability detection.
+- **Termux Optimized** â€“ Works flawlessly on Android.
+- **Cyberpunk UI** â€“ Neon colors and smooth animations.
+- **Export Reports** â€“ JSON, TXT, HTML formats.
+- **OSINT Tools** â€“ Email harvesting, social media discovery, cloud buckets.
+- **Vulnerability Scans** â€“ XSS, SQLi, CORS, Clickjacking, Subdomain Takeover.
 
 ## Modules Overview
 | # | Module | Description |
@@ -87,7 +87,7 @@ This tool is intended for **educational and ethical hacking purposes only**. Una
 [![TikTok](https://img.shields.io/badge/TIKTOK-FOLLOW-red?style=for-the-badge&logo=tiktok)](https://www.tiktok.com/@whomr.x)
 
 **If you want to donate, click on the button**
-<a href="https://saweria.co/whomrx"><img title="Donate" src="https://img.shields.io/badge/Donate-Katana%20Pro%20X-yellow?style=for-the-badge&logo=github"></a>
+<a href="https://saweria.co/whomrx"><img title="Donate" src="https://img.shields.io/badge/Donate-Katana%20Pro-yellow?style=for-the-badge&logo=github"></a>
 
 ---
 
